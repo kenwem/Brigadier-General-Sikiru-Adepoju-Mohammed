@@ -1,0 +1,146 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-obsidian: #161820;
+  --color-slate-hero: #555762;
+  --color-slate-deep: #1b1d26;
+  --color-bronze: #b59876;
+  --color-bronze-dark: #8f7250;
+  --color-bronze-light: #d7c3aa;
+  --color-alabaster: #f6f6f3;
+  --color-ink: #171921;
+  --color-muted: #5a5d68;
+  --color-hairline: #e4e2dc;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--color-alabaster);
+    color: var(--color-ink);
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    text-wrap: balance;
+  }
+}
+
+/* Seamless obsidian-to-slate studio backdrop for the real black-background portrait */
+.hero-canvas {
+  background:
+    radial-gradient(ellipse 68% 92% at 30% 52%, #000000 0%, #050608 38%, #151822 72%, #1d212e 100%);
+}
+
+.hero-portrait-mask {
+  mask-image: linear-gradient(to right, transparent 0%, black 12%, black 80%, transparent 100%),
+    linear-gradient(to top, transparent 0%, black 10%, black 92%, transparent 100%);
+  mask-composite: intersect;
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, black 12%, black 80%, transparent 100%);
+}
+
+/* Vertical rotated side CTA matching editorial reference */
+.vertical-label {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+}
+
+/* Refined markdown monograph styling without thick left accent bars */
+.monograph-prose {
+  font-size: 1.0625rem;
+  line-height: 1.78;
+  color: #2d3039;
+}
+
+.monograph-prose h2 {
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  font-weight: 600;
+  color: #171921;
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+
+.monograph-prose h3 {
+  font-family: var(--font-sans);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #171921;
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+}
+
+.monograph-prose p {
+  margin-bottom: 1.35rem;
+}
+
+.monograph-prose ul,
+.monograph-prose ol {
+  margin: 1.25rem 0 1.5rem 1.5rem;
+  list-style-type: disc;
+}
+
+.monograph-prose ol {
+  list-style-type: decimal;
+}
+
+.monograph-prose li {
+  margin-bottom: 0.5rem;
+  padding-left: 0.25rem;
+}
+
+.monograph-prose blockquote {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  line-height: 1.5;
+  font-style: italic;
+  color: #171921;
+  background-color: #efede8;
+  padding: 2rem 2.25rem;
+  margin: 2rem 0;
+  border-radius: 0.25rem;
+}
+
+.monograph-prose a {
+  color: #8f7250;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.monograph-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 2rem 0;
+  font-size: 0.9375rem;
+}
+
+.monograph-prose th,
+.monograph-prose td {
+  text-align: left;
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid #e4e2dc;
+}
+
+.monograph-prose th {
+  font-weight: 600;
+  color: #171921;
+  background-color: #f3f1ec;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
