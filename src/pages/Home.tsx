@@ -28,7 +28,7 @@ export const Home: React.FC = () => {
       </Helmet>
 
       {/* FULL-BLEED HERO MATCHING EDITORIAL REFERENCE */}
-      <section className="hero-canvas relative w-full overflow-hidden pt-[76px] lg:pt-[118px]">
+      <section className="hero-canvas relative min-h-[100svh] w-full overflow-hidden flex flex-col justify-between pt-[88px] lg:pt-[136px]">
         {/* Soft vignette right/bottom to mirror deep studio falloff */}
         <div
           aria-hidden="true"
@@ -55,7 +55,7 @@ export const Home: React.FC = () => {
         </Link>
 
         {/* Main Hero Composition */}
-        <div className="relative z-20 w-full max-w-[1400px] mx-auto px-6 lg:px-14 grid grid-cols-1 lg:grid-cols-12 items-center gap-4 lg:gap-8 pt-1 lg:pt-2 pb-4 lg:pb-5">
+        <div className="relative z-20 flex-1 w-full max-w-[1400px] mx-auto px-6 lg:px-16 grid grid-cols-1 lg:grid-cols-12 items-center gap-8 lg:gap-14 pt-4 lg:pt-6 pb-8 lg:pb-10">
           {/* Left Portrait — Official formal portrait with rectangular outline preserved */}
           <motion.div
             initial={{ opacity: 0, y: 18 }}
@@ -86,7 +86,7 @@ export const Home: React.FC = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.12, ease: [0.16, 1, 0.3, 1] }}
-            className="lg:col-span-6 order-1 lg:order-2 w-full lg:max-w-[680px] text-left lg:pl-4 flex flex-col justify-center"
+            className="lg:col-span-6 order-1 lg:order-2 w-full lg:max-w-[680px] text-left lg:pl-8 flex flex-col justify-center"
           >
             <h1 className="font-serif font-medium text-white text-[clamp(2.1rem,3.8vw,3.85rem)] leading-[1.15] tracking-[-0.01em]">
               <span className="inline-flex flex-wrap items-center gap-x-3.5 gap-y-1.5">
