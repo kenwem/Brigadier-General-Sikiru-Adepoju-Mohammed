@@ -28,7 +28,7 @@ export const Home: React.FC = () => {
       </Helmet>
 
       {/* FULL-BLEED HERO MATCHING EDITORIAL REFERENCE */}
-      <section className="hero-canvas relative min-h-[100svh] w-full overflow-hidden flex items-end lg:items-center pt-24">
+      <section className="hero-canvas relative w-full overflow-hidden pt-[76px] lg:pt-[118px]">
         {/* Soft vignette right/bottom to mirror deep studio falloff */}
         <div
           aria-hidden="true"
@@ -40,7 +40,7 @@ export const Home: React.FC = () => {
         />
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#12141c] via-[#12141c]/45 to-transparent z-10"
+          className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#12141c] via-[#12141c]/45 to-transparent z-10"
         />
 
         {/* Signature Left Edge Bronze Side Tab */}
@@ -55,16 +55,16 @@ export const Home: React.FC = () => {
         </Link>
 
         {/* Main Hero Composition */}
-        <div className="relative z-20 w-full max-w-[1400px] mx-auto px-6 lg:px-14 grid grid-cols-1 lg:grid-cols-12 items-end gap-6 lg:gap-8 min-h-[calc(100svh-7.5rem)] pt-12 lg:pt-16">
-          {/* Left Portrait — Official formal portrait seamlessly dissolved into obsidian backdrop */}
+        <div className="relative z-20 w-full max-w-[1400px] mx-auto px-6 lg:px-14 grid grid-cols-1 lg:grid-cols-12 items-center gap-4 lg:gap-8 pt-1 lg:pt-2 pb-4 lg:pb-5">
+          {/* Left Portrait — Official formal portrait with rectangular outline preserved */}
           <motion.div
             initial={{ opacity: 0, y: 18 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.75, ease: [0.16, 1, 0.3, 1] }}
-            className="lg:col-span-6 relative self-end flex justify-center lg:justify-start order-2 lg:order-1"
+            className="lg:col-span-6 relative flex justify-center lg:justify-start order-2 lg:order-1"
           >
             <div
-              className="relative w-full max-w-[560px] lg:max-w-[680px] aspect-[3/2] -mb-1 lg:-mb-2"
+              className="relative w-full max-w-[500px] lg:max-w-[610px] aspect-[3/2]"
               style={{
                 maskImage:
                   'radial-gradient(ellipse 76% 84% at 50% 48%, rgba(0,0,0,1) 58%, rgba(0,0,0,0.68) 78%, rgba(0,0,0,0) 99%)',
@@ -86,10 +86,10 @@ export const Home: React.FC = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.12, ease: [0.16, 1, 0.3, 1] }}
-            className="lg:col-span-6 order-1 lg:order-2 self-end w-full lg:max-w-[680px] lg:aspect-[3/2] lg:-mb-2 pt-10 lg:pt-0 text-left lg:pl-4 flex flex-col justify-center"
+            className="lg:col-span-6 order-1 lg:order-2 w-full lg:max-w-[680px] text-left lg:pl-4 flex flex-col justify-center"
           >
-            <h1 className="font-serif font-medium text-white text-[clamp(2.3rem,3.95vw,3.95rem)] leading-[1.16] tracking-[-0.01em]">
-              <span className="inline-flex flex-wrap items-center gap-x-3.5 gap-y-2">
+            <h1 className="font-serif font-medium text-white text-[clamp(2.1rem,3.8vw,3.85rem)] leading-[1.15] tracking-[-0.01em]">
+              <span className="inline-flex flex-wrap items-center gap-x-3.5 gap-y-1.5">
                 <span>{settings.heroRoleLine1}</span>
                 <span aria-hidden="true" className="text-[#c8a675] text-[0.52em] align-middle">
                   ◆
@@ -102,58 +102,56 @@ export const Home: React.FC = () => {
               </span>
             </h1>
 
-            <p className="mt-7 text-[15.5px] lg:text-[16.5px] leading-[1.72] text-white/82 max-w-[50ch]">
+            <p className="mt-5 lg:mt-6 text-[15px] lg:text-[16px] leading-[1.7] text-white/82 max-w-[50ch]">
               {settings.heroSubtitle}
             </p>
 
-            <div className="mt-8 sm:hidden">
+            <div className="mt-5 flex items-center justify-between gap-4">
               <Link
                 to="/contact"
-                className="inline-block text-[11px] font-medium uppercase tracking-[0.22em] text-[#e5c58e] pb-2 border-b border-[#b59876] whitespace-nowrap"
+                className="sm:hidden inline-block text-[11px] font-medium uppercase tracking-[0.22em] text-[#e5c58e] pb-1.5 border-b border-[#b59876] whitespace-nowrap"
               >
                 Contact Me
               </Link>
+              <button
+                type="button"
+                onClick={scrollToOverview}
+                className="hidden md:inline-block ml-auto mt-2 text-[10px] font-medium uppercase tracking-[0.24em] text-[#d8b780]/85 hover:text-[#e5c58e] transition-colors"
+              >
+                Scroll Down
+              </button>
             </div>
           </motion.div>
         </div>
 
-        {/* Bottom-Right Scroll Indicator */}
-        <button
-          type="button"
-          onClick={scrollToOverview}
-          className="hidden md:block absolute bottom-7 right-10 z-30 text-[10px] font-medium uppercase tracking-[0.24em] text-white/70 hover:text-white transition-colors"
-        >
-          Scroll Down
-        </button>
-      </section>
-
-      {/* HERITAGE CREDENTIALS STRIP */}
-      <section
-        id="executive-overview"
-        className="bg-[#f6f6f3] border-b border-[#e4e2dc]"
-      >
-        <div className="max-w-[1280px] mx-auto px-6 lg:px-10 py-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-10">
-          {[
-            { k: 'Commission', v: '48th Regular Course', s: 'Nigerian Army · NAEME' },
-            { k: 'Doctorate', v: 'PhD Engineering', s: 'University of Leeds, UK' },
-            { k: 'Credentials', v: 'CEng · FIMechE', s: 'Engineering Council, UK' },
-            { k: 'Appointment', v: 'Director of Logistics', s: 'National Defence College' },
-          ].map((item) => (
-            <div key={item.k} className="lg:border-r lg:last:border-r-0 border-[#e4e2dc] lg:pr-6">
-              <p className="text-[11px] uppercase tracking-[0.18em] text-[#8f7250] mb-2">
-                {item.k}
-              </p>
-              <p className="font-serif text-2xl font-semibold text-[#171921] leading-tight">
-                {item.v}
-              </p>
-              <p className="text-xs text-[#5a5d68] mt-1.5">{item.s}</p>
-            </div>
-          ))}
+        {/* HERITAGE CREDENTIALS STRIP — INTEGRATED INTO HERO */}
+        <div className="relative z-20 w-full border-t border-white/12 bg-[#12141c]/55">
+          <div className="max-w-[1400px] mx-auto px-6 lg:px-14 py-6 lg:py-8 grid grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-5 lg:gap-10">
+            {[
+              { k: 'Commission', v: '48th Regular Course', s: 'Nigerian Army · NAEME' },
+              { k: 'Doctorate', v: 'PhD Engineering', s: 'University of Leeds, UK' },
+              { k: 'Credentials', v: 'CEng · FIMechE', s: 'Engineering Council, UK' },
+              { k: 'Appointment', v: 'Director of Logistics', s: 'National Defence College' },
+            ].map((item) => (
+              <div
+                key={item.k}
+                className="lg:border-r lg:last:border-r-0 border-white/15 lg:pr-6"
+              >
+                <p className="text-[10.5px] sm:text-[11px] font-medium uppercase tracking-[0.18em] text-[#e5c58e] mb-1.5">
+                  {item.k}
+                </p>
+                <p className="font-serif text-[1.25rem] sm:text-2xl font-semibold text-white leading-tight">
+                  {item.v}
+                </p>
+                <p className="text-xs font-medium text-[#d8b780] mt-1">{item.s}</p>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
 
       {/* EXECUTIVE BIOGRAPHY SNAPSHOT */}
-      <section className="bg-white py-24 lg:py-32">
+      <section id="executive-overview" className="bg-white py-20 lg:py-28">
         <div className="max-w-[1280px] mx-auto px-6 lg:px-10 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-stretch">
           <div className="lg:col-span-5">
             <div className="aspect-[4/3] lg:h-full w-full overflow-hidden bg-[#171921]">

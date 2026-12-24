@@ -171,9 +171,9 @@ export const MilitaryCareer: React.FC = () => {
             <div className="lg:col-span-6 lg:order-2 aspect-[16/10] overflow-hidden bg-[#171921]">
               <SafeImage
                 src={settings.commandBannerUrl}
-                alt="National Defence College Nigeria complex"
+                alt="Ship House — Federal Ministry of Defence, Abuja"
                 className="w-full h-full object-cover"
-                fallbackTitle="National Defence College Nigeria"
+                fallbackTitle="Ship House — Ministry of Defence, Abuja"
               />
             </div>
             <div className="lg:col-span-6 lg:order-1">

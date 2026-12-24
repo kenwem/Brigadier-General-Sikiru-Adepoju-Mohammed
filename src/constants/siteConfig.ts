@@ -1,5 +1,5 @@
 export const SITE_ID = 'brig-gen-mohammed-portfolio';
-export const STORAGE_KEY = 'sam_portfolio_cms_v5';
+export const STORAGE_KEY = 'sam_portfolio_cms_v7';
 export const SESSION_KEY = 'sam_admin_session_active';
 export const LAST_ACTIVITY_KEY = 'admin_last_activity';
 export const ACTIVITY_CLEARED_KEY = 'dashboard_cleared_at';
@@ -29,8 +29,8 @@ export const ASSET_PATHS = {
   leeds10kMedal: '/assets/aistudio/WhatsApp_Image_2026-12-18_at_8.20.40_PM__1__808cbdaa.jpeg',
   // Supporting heritage / institutional plates
   biographyPortrait: '/assets/aistudio/Formal_Military_Portrait_753e93db.png',
-  ndaCampus: '/src/assets/images/nda_kaduna_campus_1797873001037.jpg',
-  commandBanner: '/src/assets/images/nigerian_ndc_abuja_1797873002426.jpg',
+  ndaCampus: '/assets/aistudio/image_e7f73feb.png',
+  commandBanner: '/assets/aistudio/image_0f04e3dc.png',
   labImage: '/src/assets/images/nigerian_engineering_rd_1797873003171.jpg',
   keynoteHall: '/src/assets/images/nigerian_academic_keynote_1797873002940.jpg',
   awardsShowcase: '/assets/aistudio/WhatsApp_Image_2026-12-22_at_10.36.38_AM__1__7f964264.jpeg',
