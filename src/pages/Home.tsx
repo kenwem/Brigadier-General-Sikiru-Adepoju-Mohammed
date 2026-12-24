@@ -242,16 +242,25 @@ export const Home: React.FC = () => {
                 title: 'Honours, Awards & Recognition',
                 text: 'Engineering Faculty Researcher of the Year (Leeds), overall 2nd-best postgraduate researcher, dual Chief of Army Staff commendations, and 2022 Study UK Alumni Award winner.',
                 image: settings.awardsImageUrl,
+                contain: true,
                 to: '/honours-and-awards',
                 cta: 'See Honours',
               },
             ].map((pillar) => (
               <article key={pillar.title} className="bg-white flex flex-col border border-[#e4e2dc]">
-                <div className="aspect-[4/3] overflow-hidden bg-[#171921]">
+                <div
+                  className={`aspect-[4/3] overflow-hidden ${
+                    'contain' in pillar && pillar.contain ? 'bg-[#1a1829]' : 'bg-[#171921]'
+                  }`}
+                >
                   <SafeImage
                     src={pillar.image}
                     alt={pillar.title}
-                    className="w-full h-full object-cover hover:scale-[1.03] transition-transform duration-500"
+                    className={`w-full h-full hover:scale-[1.03] transition-transform duration-500 ${
+                      'contain' in pillar && pillar.contain
+                        ? 'object-contain'
+                        : 'object-cover object-top'
+                    }`}
                     fallbackTitle={pillar.title}
                   />
                 </div>

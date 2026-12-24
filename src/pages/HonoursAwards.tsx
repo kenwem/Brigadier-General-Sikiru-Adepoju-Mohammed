@@ -46,15 +46,15 @@ export const HonoursAwards: React.FC = () => {
       {/* Feature Showcase */}
       <section className="py-20 bg-white border-b border-[#e4e2dc]">
         <div className="max-w-[1200px] mx-auto px-6 lg:px-10 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-          <div className="lg:col-span-6 overflow-hidden bg-[#0e1410] border border-[#e4e2dc]">
+          <div className="lg:col-span-5 overflow-hidden bg-[#1a1829] border border-[#e4e2dc]">
             <SafeImage
-              src="/assets/aistudio/Nigerian_Military_Honors_Display_bba7219a.png"
-              alt="Nigerian Military Honors Display with medals, ceremonial cap, coat of arms, and awards plaque"
-              className="w-full h-auto object-cover"
-              fallbackTitle="Nigerian Military Honors Display"
+              src={settings.awardsImageUrl}
+              alt="Brigadier General Sikiru Mohammed winning the 2022 British Council Study UK Alumni Award for Science and Sustainability"
+              className="w-full h-auto max-h-[560px] object-contain mx-auto"
+              fallbackTitle="Study UK Alumni Award — 2022"
             />
           </div>
-          <div className="lg:col-span-6">
+          <div className="lg:col-span-7">
             <p className="text-[11px] uppercase tracking-[0.2em] text-[#8f7250] mb-3">
               Landmark Achievement · 2017 &amp; 2022
             </p>

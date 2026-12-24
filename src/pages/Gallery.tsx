@@ -75,7 +75,7 @@ export const Gallery: React.FC = () => {
         kicker="Visual Archive"
         title="Gallery & Editorial Plates"
         subtitle="Selected studio portraits, architectural studies, laboratory documentation, and commemorative plates illustrating a multidisciplinary career."
-        imageUrl={settings.awardsImageUrl}
+        imageUrl="/assets/aistudio/Nigerian_Military_Honors_Display_bba7219a.png"
       />
 
       <section className="py-20 lg:py-24 bg-[#f6f6f3]">
@@ -119,7 +119,11 @@ export const Gallery: React.FC = () => {
                   type="button"
                   onClick={() => setLightboxItem(item)}
                   className={`relative w-full overflow-hidden text-left focus-visible:outline-2 focus-visible:outline-[#b59876] ${
-                    item.imageUrl.includes('Formal_Military_Portrait') ? 'bg-black' : 'bg-[#161820]'
+                    item.imageUrl.includes('Formal_Military_Portrait')
+                      ? 'bg-black'
+                      : item.imageUrl.includes('10.36.38_AM')
+                        ? 'bg-[#1a1829]'
+                        : 'bg-[#161820]'
                   } ${
                     category === 'All' && idx === 0 && currentPage === 1
                       ? 'aspect-[16/9]'
@@ -133,7 +137,9 @@ export const Gallery: React.FC = () => {
                     className={`w-full h-full group-hover:scale-[1.03] transition-transform duration-500 ${
                       item.imageUrl.includes('Formal_Military_Portrait')
                         ? 'object-contain object-bottom'
-                        : 'object-cover object-top'
+                        : item.imageUrl.includes('10.36.38_AM')
+                          ? 'object-contain'
+                          : 'object-cover object-top'
                     }`}
                     fallbackTitle={item.title}
                   />

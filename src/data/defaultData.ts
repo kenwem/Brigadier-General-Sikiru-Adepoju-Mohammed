@@ -28,7 +28,7 @@ export const DEFAULT_SETTINGS: SiteSettings = {
   naemeArmourUrl: ASSET_PATHS.naemeArmour,
   labImageUrl: ASSET_PATHS.leedsFormulaCar,
   keynoteHallUrl: ASSET_PATHS.keynoteHall,
-  awardsImageUrl: ASSET_PATHS.honoursDisplay,
+  awardsImageUrl: ASSET_PATHS.studyUkAward,
   copyrightText: 'Brigadier General Sikiru Adepoju Mohammed (PhD)',
   officialEmail: 'office@sikirumohammed.org',
   primaryLocation: 'National Defence College Nigeria, Abuja',
@@ -488,6 +488,19 @@ export const DEFAULT_GALLERY: GalleryItem[] = [
   },
   {
     id: 'gal-2',
+    title: 'Study UK Alumni Award — Science and Sustainability Winner (2022)',
+    category: 'Awards & Recognition',
+    year: '2022',
+    location: 'British Council · Nigeria',
+    caption:
+      'Receiving the British Council Study UK Alumni Award for Science and Sustainability along with the £3,000 winner’s prize on 26 February 2022.',
+    credit: 'Official Awards Archive',
+    imageUrl: ASSET_PATHS.studyUkAward,
+    featured: true,
+    position: 2,
+  },
+  {
+    id: 'gal-honours-display',
     title: 'Nigerian Military Honours & Awards Display',
     category: 'Awards & Recognition',
     year: '2017 – 2022',
@@ -496,7 +509,6 @@ export const DEFAULT_GALLERY: GalleryItem[] = [
       'Ceremonial display honouring Nigerian Army service decorations, commendations, and international scholarly distinctions.',
     credit: 'Official Honours Archive',
     imageUrl: ASSET_PATHS.honoursDisplay,
-    featured: true,
     position: 2,
   },
   {
