@@ -1,13 +1,16 @@
 import React, { useState } from 'react';
 import { Helmet } from 'react-helmet-async';
-import { Building2, CheckCircle2, Mail, MapPin, ShieldCheck } from 'lucide-react';
+import { Building2, CheckCircle2, Mail, MapPin, MessageCircle, ShieldCheck } from 'lucide-react';
 import { PageBanner } from '../components/PageBanner';
 import { useCMS } from '../store/cmsStore';
+import { OFFICIAL_WHATSAPP_NUMBER } from '../constants/siteConfig';
+import { buildWhatsAppUrl } from '../components/FloatingWhatsApp';
 import type { ContactMessage } from '../types';
 
 export const Contact: React.FC = () => {
   const { state, addMessage } = useCMS();
   const { settings } = state;
+  const whatsappNumber = settings.whatsappNumber || OFFICIAL_WHATSAPP_NUMBER;
 
   const [form, setForm] = useState({
     name: '',
@@ -249,6 +252,22 @@ export const Contact: React.FC = () => {
                     className="text-sm text-[#171921] hover:text-[#8f7250] mt-1 inline-block break-all"
                   >
                     {settings.officialEmail}
+                  </a>
+                </div>
+              </div>
+              <div className="flex items-start gap-4">
+                <MessageCircle className="w-5 h-5 text-[#8f7250] shrink-0 mt-0.5" strokeWidth={1.6} />
+                <div>
+                  <p className="text-xs uppercase tracking-[0.14em] text-[#5a5d68]">
+                    WhatsApp
+                  </p>
+                  <a
+                    href={buildWhatsAppUrl(whatsappNumber)}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-sm text-[#171921] hover:text-[#8f7250] mt-1 inline-block"
+                  >
+                    {whatsappNumber}
                   </a>
                 </div>
               </div>

@@ -1,12 +1,15 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, Mail, MapPin, ShieldCheck } from 'lucide-react';
+import { ArrowRight, Mail, MapPin, MessageCircle, ShieldCheck } from 'lucide-react';
 import { MonogramCrest } from './MonogramCrest';
 import { useCMS } from '../store/cmsStore';
+import { OFFICIAL_WHATSAPP_NUMBER } from '../constants/siteConfig';
+import { buildWhatsAppUrl } from './FloatingWhatsApp';
 
 export const Footer: React.FC = () => {
   const { state } = useCMS();
   const { settings } = state;
+  const whatsappNumber = settings.whatsappNumber || OFFICIAL_WHATSAPP_NUMBER;
 
   return (
     <footer className="bg-[#14161e] text-white/75 border-t border-white/10">
@@ -85,6 +88,17 @@ export const Footer: React.FC = () => {
                   className="hover:text-white transition-colors break-all"
                 >
                   {settings.officialEmail}
+                </a>
+              </div>
+              <div className="flex items-start gap-3">
+                <MessageCircle className="w-4 h-4 text-[#b59876] shrink-0 mt-0.5" />
+                <a
+                  href={buildWhatsAppUrl(whatsappNumber)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-white transition-colors"
+                >
+                  {whatsappNumber}
                 </a>
               </div>
             </div>

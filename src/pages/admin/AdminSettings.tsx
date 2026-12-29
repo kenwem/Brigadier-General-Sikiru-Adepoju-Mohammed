@@ -65,11 +65,17 @@ export const AdminSettings: React.FC = () => {
           onChange={(e) => setForm({ ...form, heroSubtitle: e.target.value })}
           className="w-full px-3 py-2.5 border border-[#e4e2dc] text-sm"
         />
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
           <input
             value={form.officialEmail}
             onChange={(e) => setForm({ ...form, officialEmail: e.target.value })}
             placeholder="Official email"
+            className="px-3 py-2.5 border border-[#e4e2dc] text-sm"
+          />
+          <input
+            value={form.whatsappNumber || ''}
+            onChange={(e) => setForm({ ...form, whatsappNumber: e.target.value })}
+            placeholder="WhatsApp number (+234...)"
             className="px-3 py-2.5 border border-[#e4e2dc] text-sm"
           />
           <input

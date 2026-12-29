@@ -1,11 +1,13 @@
 export const SITE_ID = 'brig-gen-mohammed-portfolio';
-export const STORAGE_KEY = 'sam_portfolio_cms_v7';
+export const STORAGE_KEY = 'sam_portfolio_cms_v8';
 export const SESSION_KEY = 'sam_admin_session_active';
 export const LAST_ACTIVITY_KEY = 'admin_last_activity';
 export const ACTIVITY_CLEARED_KEY = 'dashboard_cleared_at';
 export const IDLE_TIMEOUT_MS = 30 * 60 * 1000; // 30 minutes
-export const SITE_ADMIN_EMAIL = 'office@sikirumohammed.org';
+export const SITE_ADMIN_EMAIL = 'ibejulekki@samohammed.ng';
 export const ADDITIONAL_ADMIN_EMAILS = ['kennywemson1@gmail.com'];
+export const OFFICIAL_WHATSAPP_NUMBER = '+2348036405150';
+export const OFFICIAL_WHATSAPP_URL = 'https://wa.me/2348036405150';
 
 export const isAdminEmail = (email: string | null | undefined): boolean => {
   if (!email) return false;

@@ -31,6 +31,7 @@ export interface SiteSettings {
   awardsImageUrl: string;
   copyrightText: string;
   officialEmail: string;
+  whatsappNumber?: string;
   primaryLocation: string;
   hometownLocation: string;
   corpsName: string;
